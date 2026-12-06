@@ -1,2 +1,3 @@
 Ola Alfredo e essa e a nossa aula de GIT.
-Estamos aprendendo git e github
+Estamos aprendendo git e GitHub
+Estamos aprendendo o versionamento.
