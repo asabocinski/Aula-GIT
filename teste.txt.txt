@@ -1,1 +1,2 @@
-Ola Alfredo e essa e a nossa aula de GIT
+Ola Alfredo e essa e a nossa aula de GIT.
+Estamos aprendendo git e github
