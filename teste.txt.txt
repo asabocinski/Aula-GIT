@@ -1,3 +1,2 @@
-Ola Alfredo e essa e a nossa aula de GIT.
-Estamos aprendendo git e GitHub
+Ola Ze das Picanhas e essa e a nossa aula de GIT.
 Estamos aprendendo o versionamento.
